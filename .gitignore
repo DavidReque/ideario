@@ -1,0 +1,96 @@
+# Dependencias de Composer
+/vendor/
+composer.phar
+
+# Dependencias de Node.js
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de configuración local
+.env
+.env.local
+.env.production
+.env.staging
+
+# Archivos de caché y logs
+*.log
+/cache/
+/logs/
+/tmp/
+
+# Archivos del sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.phpintel/
+*.code-workspace
+.phpactor.json
+.php_cs.cache
+.php-cs-fixer.cache
+
+# Archivos de PHP
+*.php~
+*.php.bak
+
+# Archivos de configuración de servidor
+.user.ini
+php.ini
+.htaccess.local
+
+# Testing y cobertura
+/phpunit.xml
+/phpunit.xml.dist
+/.phpunit.result.cache
+/coverage/
+/.phpunit.cache/
+
+# Archivos de base de datos
+*.sql
+*.db
+*.sqlite
+
+# Archivos de backup
+*.bak
+*.backup
+*.old
+
+# Archivos temporales
+*.tmp
+*.temp
+
+
+# Archivos de uploads 
+/uploads/
+/storage/
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+
+# Archivos de sesión y caché de PHP
+/sessions/
+*.sess
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Certificados y claves
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx

@@ -1,0 +1,18 @@
+# configuracion de limites de PHP
+php_value upload_max_filesize 20M
+php_value post_max_size 25M
+php_value memory_limit 256M
+php_value max_execution_time 300
+php_value max_input_time 300
+php_value max_input_vars 5000
+
+# activar reescritura de urls amigabless
+RewriteEngine On
+
+# la base de las rutas
+RewriteBase /ideario/public/
+
+# si la solicitud no es un archivo ni carpeta existente, redirigir a index.php para centrar la logica
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
